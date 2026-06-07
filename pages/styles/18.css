@@ -1,0 +1,18 @@
+.lista-tarjetas {
+    display: flex;            
+    
+
+}
+
+
+.tarjeta {
+    display: flex;             
+    flex-direction: column;    
+    
+ 
+}
+
+
+.tarjeta button {
+    margin-top: auto;          
+}

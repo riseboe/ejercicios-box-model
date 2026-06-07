@@ -1,0 +1,16 @@
+
+.contenedor {
+    display: flex;
+}
+
+.cajaA{
+    flex-grow: 1;
+}
+
+.cajaB{
+    flex-grow: 2; 
+}
+
+.cajaC{
+    flex-grow: 1;
+}

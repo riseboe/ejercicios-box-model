@@ -1,0 +1,16 @@
+
+.campo {
+    display: flex;        
+    align-items: center;   
+    margin-bottom: 15px;  
+}
+
+
+.campo label {
+    flex: 0 0 120px;     
+}
+
+
+.campo input {
+    flex: 1;              
+}

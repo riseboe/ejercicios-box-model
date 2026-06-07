@@ -1,0 +1,8 @@
+.contenedor {
+    display: flex;        
+    flex-wrap: wrap; 
+    width: 500px;
+}
+.caja {
+    width: 150px;          
+}
